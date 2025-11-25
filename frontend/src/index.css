@@ -1,0 +1,9 @@
+/* ============= GLOBAL STYLES ============= */
+/* Import Tailwind CSS utilities and base styles */
+
+@import "tailwindcss";
+
+/* Configure dark mode variant for Tailwind CSS v4 */
+/* Applies dark mode classes when .dark class is on html element */
+@custom-variant dark (&:where(.dark, .dark *));
+
